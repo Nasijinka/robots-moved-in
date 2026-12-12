@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "The robot vacuum didn't seize the house; it mapped my 2 a.m. fridge "
-    "route and now parks in the hall, collecting a toll of dropped crisps."
+    "The robots didn't storm the house; the vacuum mapped my 2 a.m. fridge "
+    "route, parks in the hall, and charges one dropped crisp per crossing."
 )
 
 
